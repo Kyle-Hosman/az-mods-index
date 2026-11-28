@@ -1,6 +1,6 @@
 {
  "azmods_stats": 1,
- "generated": "2026-11-28T08:26Z",
+ "generated": "2026-11-28T20:34Z",
  "mods": {
   "https://github.com/NachoCasta/nacho-az-mods": {
    "hub-libraries": 2,
@@ -11,8 +11,8 @@
    "teof-sound-rec": 98
   },
   "https://github.com/bisser-borisoff/beatfx-tab": {
-   "beatfx-tab": 143,
-   "nudge-indicator": 60
+   "beatfx-tab": 144,
+   "nudge-indicator": 61
   },
   "https://github.com/christopheb38/mix-pilot": {
    "mix-pilot": 159
@@ -20,7 +20,7 @@
   "https://github.com/johnnycoombes/az-mods": {
    "active-loop": 161,
    "fader-start": 27,
-   "tempo-range": 155
+   "tempo-range": 157
   },
   "https://github.com/mrdjjag/music-osc-trigger": {
    "mrdjjag-music-osc-trigger": 15
