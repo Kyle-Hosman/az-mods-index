@@ -1,6 +1,6 @@
 {
  "azmods_stats": 1,
- "generated": "2026-12-08T19:03Z",
+ "generated": "2026-12-09T11:58Z",
  "mods": {
   "https://github.com/NachoCasta/nacho-az-mods": {
    "hub-libraries": 2,
@@ -11,12 +11,12 @@
    "teof-sound-rec": 108
   },
   "https://github.com/bisser-borisoff/beatfx-tab": {
-   "beatfx-tab": 174,
-   "nudge-indicator": 88,
-   "phrase-pilot": 13
+   "beatfx-tab": 177,
+   "nudge-indicator": 90,
+   "phrase-pilot": 15
   },
   "https://github.com/christopheb38/mix-pilot": {
-   "mix-pilot": 188
+   "mix-pilot": 191
   },
   "https://github.com/johnnycoombes/az-mods": {
    "active-loop": 178,
@@ -28,9 +28,9 @@
   },
   "https://github.com/twistedmind-afk/Twisted-AZ-Mods": {
    "4-deck-pro-dj-link": 3,
-   "4-deck-pro-dj-link-plus": 57,
-   "change-deck-on-load": 64,
-   "led-blink-on-air": 85
+   "4-deck-pro-dj-link-plus": 58,
+   "change-deck-on-load": 66,
+   "led-blink-on-air": 86
   }
  }
 }
