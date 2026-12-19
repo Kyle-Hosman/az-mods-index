@@ -1,27 +1,27 @@
 {
  "azmods_stats": 1,
- "generated": "2026-12-19T05:43Z",
+ "generated": "2026-12-19T12:45Z",
  "mods": {
   "https://github.com/NachoCasta/nacho-az-mods": {
    "hub-libraries": 2,
-   "nachocasta-native-usb-names": 121,
+   "nachocasta-native-usb-names": 122,
    "usb-hub-support": 236
   },
   "https://github.com/Teo-F/teof-sound-rec": {
-   "teof-sound-rec": 114
+   "teof-sound-rec": 115
   },
   "https://github.com/bisser-borisoff/beatfx-tab": {
-   "beatfx-tab": 202,
-   "nudge-indicator": 113,
-   "phrase-pilot": 32
+   "beatfx-tab": 203,
+   "nudge-indicator": 114,
+   "phrase-pilot": 34
   },
   "https://github.com/christopheb38/mix-pilot": {
    "mix-pilot": 208
   },
   "https://github.com/johnnycoombes/az-mods": {
-   "active-loop": 187,
+   "active-loop": 188,
    "fader-start": 33,
-   "tempo-range": 181
+   "tempo-range": 182
   },
   "https://github.com/mrdjjag/music-osc-trigger": {
    "mrdjjag-music-osc-trigger": 26
