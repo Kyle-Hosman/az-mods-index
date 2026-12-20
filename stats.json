@@ -1,6 +1,6 @@
 {
  "azmods_stats": 1,
- "generated": "2026-12-20T05:38Z",
+ "generated": "2026-12-20T12:51Z",
  "mods": {
   "https://github.com/NachoCasta/nacho-az-mods": {
    "hub-libraries": 2,
@@ -11,7 +11,7 @@
    "teof-sound-rec": 116
   },
   "https://github.com/bisser-borisoff/beatfx-tab": {
-   "beatfx-tab": 206,
+   "beatfx-tab": 207,
    "nudge-indicator": 117,
    "phrase-pilot": 36
   },
