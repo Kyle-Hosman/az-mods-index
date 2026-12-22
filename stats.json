@@ -1,11 +1,11 @@
 {
  "azmods_stats": 1,
- "generated": "2026-12-21T16:13Z",
+ "generated": "2026-12-22T00:59Z",
  "mods": {
   "https://github.com/NachoCasta/nacho-az-mods": {
    "hub-libraries": 2,
    "nachocasta-native-usb-names": 123,
-   "usb-hub-support": 239
+   "usb-hub-support": 241
   },
   "https://github.com/Teo-F/teof-sound-rec": {
    "teof-sound-rec": 117
@@ -16,7 +16,7 @@
    "phrase-pilot": 37
   },
   "https://github.com/christopheb38/mix-pilot": {
-   "mix-pilot": 210
+   "mix-pilot": 211
   },
   "https://github.com/johnnycoombes/az-mods": {
    "active-loop": 190,
