@@ -1,11 +1,11 @@
 {
  "azmods_stats": 1,
- "generated": "2026-12-22T00:59Z",
+ "generated": "2026-12-22T14:37Z",
  "mods": {
   "https://github.com/NachoCasta/nacho-az-mods": {
    "hub-libraries": 2,
    "nachocasta-native-usb-names": 123,
-   "usb-hub-support": 241
+   "usb-hub-support": 242
   },
   "https://github.com/Teo-F/teof-sound-rec": {
    "teof-sound-rec": 117
@@ -28,7 +28,7 @@
   },
   "https://github.com/twistedmind-afk/Twisted-AZ-Mods": {
    "4-deck-pro-dj-link": 3,
-   "4-deck-pro-dj-link-plus": 65,
+   "4-deck-pro-dj-link-plus": 66,
    "change-deck-on-load": 72,
    "led-blink-on-air": 95
   }
